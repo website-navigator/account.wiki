@@ -1,9 +1,9 @@
-## 账户/Subject（身份）
-管理账户的本质——存在性。
+## 账户/Subject
+账户或者 Subject 是一种身份，其本质是存在性，可被 Identify（识别，认出）。
 
-包含用于 Identification （识别、鉴定）和查找账户的信息，它们都是全局唯一的，例如：
-- [ ] 随机分配的内部 ID（nonnull）
-- [ ] 用户名（optional）
+Identification 的依据是唯一的（可通过其找出 Subject），公开的（不必加密），例如：
+- [ ] 随机分配的内部 ID（本系统中 required）
+- [ ] 用户名（本系统中 optional）
 
 ### 事务
 - [ ] 增：创建
