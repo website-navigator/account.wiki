@@ -15,4 +15,4 @@ MultipleTypeAuthenticationService 可以通过与 ServiceRegister 类似的 Auth
 
 MultipleTypeAuthenticationService 负责完成其中的 ①。
 
-② 则由不同类型的 AuthenticationSpi 完成。如 Password 类型的 Certificate 由 PasswordAuthentication 负责完成 ②，Token 类型的 Certificate 由 TokenAuthentication 负责完成 ②。
+② 则由不同类型的 AuthenticationSpi 完成。例如 Password 类型的 Certificate 由 PasswordAuthentication 负责完成 ②，Token 类型的 Certificate 由 TokenAuthentication 负责完成 ②。
