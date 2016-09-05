@@ -1,6 +1,6 @@
 ## 结构
 
-![AuthenticationService](http://yuml.me/diagram/nofunky;dir:LR/class/[AuthenticationService]^-[MultipleTypeAuthenticationService], [MultipleTypeAuthenticationService]uses-.->[AuthenticationSpi], [AuthenticationSpi]^-[PasswordAuthentication], [AuthenticationSpi]^-[TokenAuthentication].svg)
+![AuthenticationService](http://yuml.me/diagram/nofunky/class/[AuthenticationService]^-[MultipleTypeAuthenticationService], [MultipleTypeAuthenticationService]uses-.->[AuthenticationSpi], [AuthenticationSpi]^-[PasswordAuthentication], [AuthenticationSpi]^-[TokenAuthentication].svg)
 
 有多种类型的 Authentication 实现，如密码认证、Token 令牌认证。
 
